@@ -3,15 +3,15 @@
 ## Description
 This project detects vehicles from video and estimates their speed using OpenCV.
 
-## Features
-- Vehicle detection
-- Vehicle tracking
-- Speed estimation (km/h)
-
 ## Technologies Used
 - Python
+- Computer Vision
 - OpenCV
-- NumPy
+- Image Processing
+- Object Detection
+- Object Tracking
+- Camera Calibration
+- Vechile Speed Estimation
 
 ## How to Run
 
